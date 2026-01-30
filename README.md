@@ -54,22 +54,6 @@ python app.py
 
 3. Saisissez un e-mail dans le formulaire et cliquez sur "Analyser"
 
-### Utilisation Programmative
-
-```python
-from spam_detector import SpamDetector
-from pathlib import Path
-
-# Charger le détecteur
-detector = SpamDetector(Path("models/spam_detector.joblib"))
-
-# Faire une prédiction
-result = detector.predict("Free entry in 2 a wkly comp to win FA Cup final!")
-print(f"Label: {result.label}")  # spam ou ham
-print(f"Confiance: {result.confidence}")  # score de confiance
-```
-
-
 ## 📈 Caractéristiques Techniques
 
 - **Algorithme** : Régression Logistique
